@@ -1,15 +1,17 @@
-# Shift Planner
+# ShiftPlanner
 
-A simple Java console application for managing employee work shifts.  
-Allows adding vacation days for employees and automatically generates a weekly shift schedule.
+A Java-based application for employee shift planning.  
+Built to address real business needs in workforce scheduling.
 
-## . Features
-- Add vacation days for employees
-- Generate a weekly work schedule
-- Handles invalid inputs (wrong dates, unknown names, incorrect menu choices)
+## Features
+- Add and manage employees
+- Assign shifts
+- View schedules
 
-## . How to Run
-1. Make sure you have Java 17 or newer installed.
-2. Clone the repository:
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+## Technologies
+- Java
+
+## How to run
+1. Clone the repository
+2. Open the project in your IDE
+3. Run the `Main` class
